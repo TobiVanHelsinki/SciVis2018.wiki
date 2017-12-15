@@ -21,3 +21,7 @@ Zum einen weiß ich nicht, wie und wo ich das geparste ansprechen soll und zum a
 Erkenntnis: Nutze die Beispiele
 https://www.vtk.org/Wiki/VTK/Examples/CSharp#VTK_Formats
 
+Der vtkXMLImageDataReader ist der richtige, aber in der Version 5.6 der ActiViz Software liest er nur vti Daten bis Version 0.9 ein. Unsere Daten sind Version 2.1. Daher versuche ich an die aktuelle Version zu gelangen.
+https://github.com/dlrdave/activizdotnet
+https://github.com/dlrdave/mummy
+Mal sehen, wie einfach das bauen wird.
