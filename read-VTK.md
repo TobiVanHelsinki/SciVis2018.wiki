@@ -24,4 +24,5 @@ https://www.vtk.org/Wiki/VTK/Examples/CSharp#VTK_Formats
 Der vtkXMLImageDataReader ist der richtige, aber in der Version 5.6 der ActiViz Software liest er nur vti Daten bis Version 0.9 ein. Unsere Daten sind Version 2.1. Einfach die Version auf 0.9 lässt den Reader zwar mit dem einlesen beginnen, wirft aber eine Div by Zero Exception ... . Daher versuche ich an die aktuelle Version zu gelangen.
 https://github.com/dlrdave/activizdotnet
 https://github.com/dlrdave/mummy
+https://gitlab.kitware.com/vtk/vtk
 Mal sehen, wie einfach das bauen wird.
