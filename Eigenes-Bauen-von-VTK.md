@@ -6,3 +6,7 @@ Hier gibt es eine entsprechende [Anleitung](ttps://www.particleincell.com/2011/v
 Das funktioniert auch soweit. Nur nicht mit C#.
 Eine andere Anleitung ist die von [Kitware ActiViz](https://www.kitware.eu/product/activiz).
 Im Nachfolgenden Dokumentiere ich Besonderheiten bei dieser Anleitung.
+CVS Installieren (binär) -> http://cvsgui.sourceforge.net/ (nicht den bare installer nehmen)
+gccxml Installieren (git+cmake, verläuft ohne Probleme) -> http://gccxml.github.io/HTML/Download.html
+mummy installieren (git+cmake, verläuft ) -> git://public.kitware.com/mummy.git
+activizdotnet installieren (git+cmake, verläuft ) -> git://public.kitware.com/activizdotnet.git
