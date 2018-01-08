@@ -1,0 +1,8 @@
+VTK muss (vermutlich) in der aktuellen Version benutzt werden. Dazu ist es wohl nötig, die aktuelle Version selber zu bauen.
+
+Prof. Hlawitschka meinte, es gäbe einen C# Wrapper direkt eingebaut in VTK.
+Dazu ist es wohl nur nötig, VTK mit CMAKE zu bauen.
+Hier gibt es eine entsprechende [Anleitung](ttps://www.particleincell.com/2011/vtk-java-visualization/) für Java h .
+Das funktioniert auch soweit. Nur nicht mit C#.
+Eine andere Anleitung ist die von [Kitware ActiViz](https://www.kitware.eu/product/activiz).
+Im Nachfolgenden Dokumentiere ich Besonderheiten bei dieser Anleitung.
