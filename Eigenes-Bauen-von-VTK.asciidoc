@@ -26,7 +26,6 @@ Im Nachfolgenden Dokumentiere ich Besonderheiten bei dieser Anleitung.
 *** Visual Studio 2008 / 2010
 ** (alternative zu gccxml) CastXML
 *** CLANG
-**** CMake hängt sich auf, da es versucht, ein c file zu kompilieren
 *** LLVM
 
 == Build Status
@@ -45,3 +44,5 @@ Im Nachfolgenden Dokumentiere ich Besonderheiten bei dieser Anleitung.
 ** CMake 3.10.1 generate
 ** VS15 Build viele Fehler
 ** VS9 Build keine Fehler
+* CLANG
+* CMake hängt sich auf, da es versucht, ein c file zu kompilieren
