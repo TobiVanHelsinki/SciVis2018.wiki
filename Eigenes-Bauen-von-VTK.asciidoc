@@ -13,8 +13,9 @@ Im Nachfolgenden Dokumentiere ich Besonderheiten bei dieser Anleitung.
 * CVS (binär) -> http://cvsgui.sourceforge.net/ (nicht den bare installer nehmen)
 * CMake -> https://cmake.org/files/
 * gccxml -> http://gccxml.github.io/HTML/Download.html
-* mummy -> git://public.kitware.com/mummy.git
-* activizdotnet -> git://public.kitware.com/activizdotnet.git
+* mummy -> https://github.com/dlrdave/mummy
+* VTK -> https://gitlab.kitware.com/vtk/vtk
+* activizdotnet -> https://github.com/dlrdave/activizdotnet
 
 == Abhängigkeiten und Status
 
