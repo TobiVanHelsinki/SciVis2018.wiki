@@ -10,10 +10,11 @@ Im Nachfolgenden Dokumentiere ich Besonderheiten bei dieser Anleitung.
 
 == Downloadquellen
 
-* CVS Installieren (binär) -> http://cvsgui.sourceforge.net/ (nicht den bare installer nehmen)
-* gccxml Installieren (git+cmake, verläuft ohne Probleme) -> http://gccxml.github.io/HTML/Download.html
-* mummy installieren (git+cmake, verläuft ) -> git://public.kitware.com/mummy.git
-* activizdotnet installieren (git+cmake, verläuft ) -> git://public.kitware.com/activizdotnet.git
+* CVS (binär) -> http://cvsgui.sourceforge.net/ (nicht den bare installer nehmen)
+* CMake -> https://cmake.org/files/
+* gccxml -> http://gccxml.github.io/HTML/Download.html
+* mummy -> git://public.kitware.com/mummy.git
+* activizdotnet -> git://public.kitware.com/activizdotnet.git
 
 == Abhängigkeiten und Status
 
@@ -31,8 +32,15 @@ Im Nachfolgenden Dokumentiere ich Besonderheiten bei dieser Anleitung.
 
 * activizdotnet
 * VTK
-** CMake 3.10.1 config, generate, VS15 Build
+** CMake 3.10.1 config
+** CMake 3.10.1 generate
+** VS15 Build dauert ewig
 * Mummy
 ** CMake 3.10.1 config Probleme (zu neue CMAKE Ver.)
+** VS15 Build keine Fehler
+** VS9 Build keine Fehler
 * gccxml
-** CMake 3.10.1 config, generate, VS15 Build viele Fehler, VS9 Build
+** CMake 3.10.1 config
+** CMake 3.10.1 generate
+** VS15 Build viele Fehler
+** VS9 Build keine Fehler
