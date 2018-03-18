@@ -21,9 +21,10 @@ Im Nachfolgenden Dokumentiere ich Besonderheiten bei dieser Anleitung.
 
 * activizdotnet
 ** VTK
+*** Visual Studio 12 (2013)+
 ** Mummy
 ** gccxml (veraltet, Nachfolger: CastXML)
-*** Visual Studio 2008 / 2010
+*** Visual Studio 9 (2008) oder 10 (2010)
 ** (alternative zu gccxml) CastXML
 *** CLANG
 *** LLVM
@@ -31,15 +32,20 @@ Im Nachfolgenden Dokumentiere ich Besonderheiten bei dieser Anleitung.
 == Build Status
 
 * activizdotnet
-* VTK
+* VTK (in gccxml 2004 Version)
 ** CMake 3.10.1 config
 ** CMake 3.10.1 generate
-** VS15 Build dauert ewig
+** VS15 Build dauert ewig (wegen Add.Downloads) 
+* VTK (in gccxml 2017 Version)
+** CMake 3.10.1 config
+** CMake 3.10.1 
+** VS15 
 * Mummy
 ** CMake 3.10.1 config Probleme (zu neue CMAKE Ver.)
 ** VS15 Build keine Fehler
 ** VS9 Build keine Fehler
 * gccxml
+** Downloadbar in 2004 Version
 ** CMake 3.10.1 config
 ** CMake 3.10.1 generate
 ** VS15 Build viele Fehler
