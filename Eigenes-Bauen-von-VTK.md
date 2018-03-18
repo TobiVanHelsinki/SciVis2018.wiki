@@ -10,3 +10,15 @@ CVS Installieren (binär) -> http://cvsgui.sourceforge.net/ (nicht den bare inst
 gccxml Installieren (git+cmake, verläuft ohne Probleme) -> http://gccxml.github.io/HTML/Download.html
 mummy installieren (git+cmake, verläuft ) -> git://public.kitware.com/mummy.git
 activizdotnet installieren (git+cmake, verläuft ) -> git://public.kitware.com/activizdotnet.git
+
+### Abhängigkeiten und Status
+* activizdotnet
+** CMake
+** VTK
+** Mummy
+** gccxml (veraltet, Nachfolger: CastXML)
+*** Visual Studio 2008 / 2010
+** CastXML
+*** CLANG
+**** CMake hängt sich auf, da es versucht, ein c file zu kompilieren
+*** LLVM
