@@ -13,9 +13,9 @@ activizdotnet installieren (git+cmake, verläuft ) -> git://public.kitware.com/a
 
 ### Abhängigkeiten und Status
 * activizdotnet
-** CMake
-** VTK
-** Mummy
+* * CMake
+* * VTK
+* * Mummy
 ** gccxml (veraltet, Nachfolger: CastXML)
 *** Visual Studio 2008 / 2010
 ** CastXML
