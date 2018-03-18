@@ -4,7 +4,7 @@ Prof. Hlawitschka meinte, es gäbe einen C# Wrapper direkt eingebaut in VTK.
 Dazu ist es wohl nur nötig, VTK mit CMAKE zu bauen.
 Hier gibt es eine entsprechende (https://www.particleincell.com/2011/vtk-java-visualization/[Anleitung]) für Java.
 Das funktioniert auch soweit - Nur nicht mit C#.
-Eine andere Anleitung ist die von (https://www.kitware.eu/product/activiz[Kitware ActiViz]).
+Eine andere Anleitung ist die von (https://www.kitware.eu/product/activiz[Kitware ActiViz] https://www.vtk.org/Wiki/VTK/CSharp/ActiViz/Build[Detail]).
 
 Im Nachfolgenden Dokumentiere ich Besonderheiten bei dieser Anleitung.
 
