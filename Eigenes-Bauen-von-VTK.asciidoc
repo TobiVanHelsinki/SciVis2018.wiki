@@ -52,3 +52,7 @@ Im Nachfolgenden Dokumentiere ich Besonderheiten bei dieser Anleitung.
 ** VS9 Build keine Fehler
 * CLANG
 ** CMake hängt sich auf, da es versucht, ein c file zu kompilieren
+
+== Generelle Dinge
+
+* nimmt keine Pfade mit Klammern oder Leerzeichen
