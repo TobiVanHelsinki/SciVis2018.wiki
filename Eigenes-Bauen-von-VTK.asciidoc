@@ -26,3 +26,13 @@ Im Nachfolgenden Dokumentiere ich Besonderheiten bei dieser Anleitung.
 *** CLANG
 **** CMake hängt sich auf, da es versucht, ein c file zu kompilieren
 *** LLVM
+
+== Build Status
+
+* activizdotnet
+* VTK
+** CMake 3.10.1 config, generate, VS15 Build
+* Mummy
+** CMake 3.10.1 config Probleme (zu neue CMAKE Ver.)
+* gccxml
+** CMake 3.10.1 config, generate, VS15 Build viele Fehler, VS9 Build
