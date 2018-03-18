@@ -17,7 +17,7 @@ Im Nachfolgenden Dokumentiere ich Besonderheiten bei dieser Anleitung.
 * VTK -> https://gitlab.kitware.com/vtk/vtk
 * activizdotnet -> https://github.com/dlrdave/activizdotnet
 
-== Abhängigkeiten und Status
+== Abhängigkeiten
 
 * activizdotnet
 ** VTK
@@ -45,4 +45,4 @@ Im Nachfolgenden Dokumentiere ich Besonderheiten bei dieser Anleitung.
 ** VS15 Build viele Fehler
 ** VS9 Build keine Fehler
 * CLANG
-* CMake hängt sich auf, da es versucht, ein c file zu kompilieren
+** CMake hängt sich auf, da es versucht, ein c file zu kompilieren
