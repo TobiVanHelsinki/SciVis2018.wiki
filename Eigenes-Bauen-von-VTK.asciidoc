@@ -18,12 +18,11 @@ Im Nachfolgenden Dokumentiere ich Besonderheiten bei dieser Anleitung.
 == Abhängigkeiten und Status
 
 * activizdotnet
-** CMake
 ** VTK
 ** Mummy
 ** gccxml (veraltet, Nachfolger: CastXML)
 *** Visual Studio 2008 / 2010
-** CastXML
+** (alternative zu gccxml) CastXML
 *** CLANG
 **** CMake hängt sich auf, da es versucht, ein c file zu kompilieren
 *** LLVM
