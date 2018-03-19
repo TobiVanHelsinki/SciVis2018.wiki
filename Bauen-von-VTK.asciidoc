@@ -1,4 +1,4 @@
-# Installation
+# Bauen von VTK für CS
 
 VTK ist Bibliothek in c++
 Es gibt einen Wrapper für C#
@@ -27,11 +27,15 @@ https://www.vtk.org/wp-content/uploads/2015/04/file-formats.pdf
 ## Erfahrungen
 ACHTUNG *.dll Files konnten nicht bei der 64 Bit Version geladen werden (WinForms) (system.badimageformatexception https://stackoverflow.com/questions/5229310/system-badimageformatexception-could-not-load-file-or-assembly)
 
-Bei einer .Net Core Konsolen Anwendung wehlte VTK der WinForms NameSpace (logishc, aber dennoch 💁‍♂️…)
+Bei einer .Net Core Konsolen Anwendung wehlte VTK der WinForms NameSpace (logisch, aber dennoch 💁‍♂️…)
 Bei einer .Net Konsolen Anwendung wird funktioniert VKT in der 32 Bit Version.
 
 ## Fazit:
 Projekttyp: "Konsolen-App (.Net Framework)"
 VKT Libs: Über den NuGet-PaketManager nach "Kitware" oder "Activiz" suchen und "Activiz.NET.x86" installieren (fügt die Verweise "Kitware.VTK" und "Kitware.mummy.Runtime" hinzu)
 
+# Bauen von VTK für CPP
+
+Dafür habe ich hier eine super Anleitung gefunden.
+http://www.cs.uakron.edu/~xiao/visualization/VTK-Installation-Tutorial.html
 
