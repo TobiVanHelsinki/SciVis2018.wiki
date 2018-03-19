@@ -7,7 +7,7 @@ Das funktioniert auch soweit - Nur nicht mit C#.
 Eine andere Anleitung ist die von (https://www.kitware.eu/product/activiz[Kitware ActiViz] https://www.vtk.org/Wiki/VTK/CSharp/ActiViz/Build[Detail]).
 
 Leider klappt das bauen von ActiViz nicht. Es werden keine Dateien im Ordner "export-layer" nach dem Schema "<Name>EL.cxx" gebaut, warum weiß ich nicht. 
-http://vtk.1045678.n5.nabble.com/Activiz-6-2-with-VTK-6-2-and-NET-4-0-Build-Success-td5733889.html[Hier] werden ähnliche Dinge beschrieben. Aus dieser Quelle entnehme ich, dass es wohl nicht in annehmbarer Zeit möglich ist, das in C# hinzubekommen. Nicht, wenn man von der maximal möglichen Zeit ausgeht, die es brauchen würde.
+http://vtk.1045678.n5.nabble.com/Activiz-6-2-with-VTK-6-2-and-NET-4-0-Build-Success-td5733889.html[Hier] und http://vtkusers.public.kitware.narkive.com/GBRlPnRe/activiz-6-2-with-vtk-6-2-and-net-4-0-build-success[Hier] werden ähnliche Dinge beschrieben. Aus dieser Quelle entnehme ich, dass es wohl nicht in annehmbarer Zeit möglich ist, das in C# hinzubekommen. Nicht, wenn man von der maximal möglichen Zeit ausgeht, die es brauchen würde.
 
 Im Nachfolgenden Dokumentiere ich Besonderheiten bei dieser Anleitung.
 
