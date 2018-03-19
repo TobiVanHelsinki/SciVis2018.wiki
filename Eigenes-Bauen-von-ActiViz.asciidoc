@@ -1,4 +1,4 @@
-VTK muss (vermutlich) in der aktuellen Version benutzt werden. Dazu ist es wohl nötig, die aktuelle Version selber zu bauen.
+ActiViz muss (vermutlich) in der aktuellen Version benutzt werden. Dazu ist es wohl nötig, die aktuelle Version selber zu bauen.
 
 Prof. Hlawitschka meinte, es gäbe einen C# Wrapper direkt eingebaut in VTK.
 Dazu ist es wohl nur nötig, VTK mit CMAKE zu bauen.
