@@ -1,4 +1,4 @@
-= Read VTKData in CS =
+== ZeitDoku ==
 Installation hat soweit geklappt, jetzt einlesen der Meteor Daten
 Fehler1: Beim einlesen
 ERROR: In ..\..\..\..\vtksource-prefix\src\vtksource\IO\vtkDataReader.cxx, line 500
@@ -22,7 +22,7 @@ Erkenntnis: Nutze die [https://www.vtk.org/Wiki/VTK/Examples/CSharp#VTK_Formats 
 Der vtkXMLImageDataReader ist der richtige, aber in der Version 5.6 der ActiViz Software liest er nur vti Daten bis Version 0.9 ein. Unsere Daten sind Version 2.1. Einfach die Version auf 0.9 lässt den Reader zwar mit dem einlesen beginnen, wirft aber eine Div by Zero Exception ... . Daher versuche ich an die aktuelle Version zu gelangen.
 Mal sehen, wie einfach das bauen wird. (Eigene Page)
 
-Nachdem Bauen muss ich nun VTK bedienen. Das ist nicht so ganz einfach. Die Dateien anzeigen ist kein Problem, aber die Daten aus dem File zu bekommen nicht, es gibt dafür keine Beispiele. Nach vielen ausprobieren habe ich den Richtigen Weg gefunden
+Nachdem Bauen muss ich nun VTK bedienen. Das ist nicht so ganz einfach. Die Dateien anzeigen ist kein Problem, aber die Daten aus dem File zu bekommen nicht, es gibt dafür keine Beispiele. Nach vielen ausprobieren habe ich den Richtigen Weg gefunden, siehe das nächste Kapitel. Nun müssen die Daten richtig interpretiert werden.
 
 == Um an die Daten zu gelangen: ==
 
