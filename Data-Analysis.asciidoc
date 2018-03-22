@@ -1,3 +1,4 @@
 * Es gibt 27000000 Punkte je Skalarfeld (Array).
 * Es sind 300 Punkte in jede Dimension
 * Es sind 3 Dimensionen
+* Schreiben einer Methode, die alle Daten aufbereitet
