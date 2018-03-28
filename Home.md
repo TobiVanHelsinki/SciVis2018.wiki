@@ -1,1 +1,0 @@
-Im Wiki schreibe ich meine Erfahrungen nieder

@@ -1,0 +1,6 @@
+Im Wiki schreibe ich meine Erfahrungen nieder
+
+* Bauen von VTK beschreibt das komplette selbstkompilieren des SourceCodes
+* Installieren von VTK beschreibt das bereitstellen der Bibliotheken
+* Read Data beschreibt die Vorgänge, die nötig sind, um mit den VTK APIs, aus den *.vti Dateien, sinnvolle Informationen herauszubekommen
+* Danach kommt DataAnalysis, hier bin ich aber schnell auf OneNote ausgewichen, da es schneller mehr Möglichkeiten bereitstellt
