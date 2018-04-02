@@ -6,9 +6,9 @@ Installiert ein paar *.dll Files, die vtk für .Net Anwendungen verfügbar mache
 [https://www.kitware.eu/product/activiz ActiViz WebSite]
 
 == Installation: ==
-[https://www.vtk.org/Wiki/VTK/CSharp/ActiViz.NET/ Wiki Installations Anleitung]
+[https://www.vtk.org/Wiki/VTK/CSharp/ActiViz.NET Wiki Installations Anleitung]
 
-[https://www.kitware.eu/core/public/data/ActiViz.NET_5.2_Users_Guide.pdf/ Offizielle Installations Anleitung]
+[https://www.kitware.eu/core/public/data/ActiViz.NET_5.2_Users_Guide.pdf Offizielle Installations Anleitung]
 
 Aber viel Einfacher mit PaketManager: 
 
