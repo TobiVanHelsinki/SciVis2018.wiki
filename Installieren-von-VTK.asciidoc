@@ -4,14 +4,14 @@ VTK ist Bibliothek in c++
 Es gibt einen Wrapper für C#
 Wrapper "ActiViz" bereitgestellt von "Kitware"
 Installiert ein paar *.dll Files, die vtk für .Net Anwendungen verfügbar machen.
+[https://www.kitware.eu/product/activiz ActiViz WebSite]
 
 ## Installation:
-https://www.vtk.org/Wiki/VTK/CSharp/ActiViz.NET
-https://www.kitware.eu/product/activiz
-Offizielle Installations Anleitung
-https://www.kitware.eu/core/public/data/ActiViz.NET_5.2_Users_Guide.pdf
 
-Aber viel Einfacher mit PaketManager
+[https://www.vtk.org/Wiki/VTK/CSharp/ActiViz.NET/ Wiki Installations Anleitung]
+[https://www.kitware.eu/core/public/data/ActiViz.NET_5.2_Users_Guide.pdf/ Offizielle Installations Anleitung]
+
+Aber viel Einfacher mit PaketManager: 
 https://www.nuget.org/packages/Activiz.NET.x64/5.8.0
 https://www.nuget.org/packages/Activiz.NET.x86/5.8.0
 
