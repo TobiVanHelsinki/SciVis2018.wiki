@@ -6,7 +6,6 @@ Wrapper "ActiViz" bereitgestellt von "Kitware"
 Installiert ein paar *.dll Files, die vtk für .Net Anwendungen verfügbar machen.
 
 ## Installation:
-https://www.vtk.org/Wiki/VTK/Examples/CSharp
 https://www.vtk.org/Wiki/VTK/CSharp/ActiViz.NET
 https://www.kitware.eu/product/activiz
 Offizielle Installations Anleitung
@@ -15,10 +14,6 @@ https://www.kitware.eu/core/public/data/ActiViz.NET_5.2_Users_Guide.pdf
 Aber viel Einfacher mit PaketManager
 https://www.nuget.org/packages/Activiz.NET.x64/5.8.0
 https://www.nuget.org/packages/Activiz.NET.x86/5.8.0
-
-## CodeBeispiele
-https://www.vtk.org/Wiki/VTK/Examples/CSharp (ungetestet)
-https://sourceforge.net/projects/vtknetexamples/ (ungetestet)
 
 ## Generell:
 VTK Formate
