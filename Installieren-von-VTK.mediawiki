@@ -16,7 +16,7 @@ https://www.nuget.org/packages/Activiz.NET.x64/5.8.0
 
 https://www.nuget.org/packages/Activiz.NET.x86/5.8.0
 
-==Generell:==
+==Generell==
 VTK Formate
 https://www.vtk.org/wp-content/uploads/2015/04/file-formats.pdf
 
@@ -26,11 +26,10 @@ ACHTUNG *.dll Files konnten nicht bei der 64 Bit Version geladen werden (WinForm
 Bei einer .Net Core Konsolen Anwendung wehlte VTK der WinForms NameSpace (logisch, aber dennoch 💁‍♂️…)
 Bei einer .Net Konsolen Anwendung wird funktioniert VKT in der 32 Bit Version.
 
-==Fazit:==
+==Fazit==
 Projekttyp: "Konsolen-App (.Net Framework)"
 VKT Libs: Über den NuGet-PaketManager nach "Kitware" oder "Activiz" suchen und "Activiz.NET.x86" installieren (fügt die Verweise "Kitware.VTK" und "Kitware.mummy.Runtime" hinzu)
 
 ==für CPP==
 Dafür habe ich hier eine super Anleitung gefunden.
 http://www.cs.uakron.edu/~xiao/visualization/VTK-Installation-Tutorial.html
-
